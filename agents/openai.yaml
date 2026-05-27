@@ -1,0 +1,7 @@
+interface:
+  display_name: "抖音生鲜内容主图"
+  short_description: "按参考图生成抖音内容化生鲜电商主图"
+  default_prompt: "Use $douyin-fresh-main-image to turn fresh produce reference photos into Douyin ecommerce content-style main images."
+
+policy:
+  allow_implicit_invocation: true
